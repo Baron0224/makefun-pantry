@@ -120,6 +120,11 @@ FILE_MODE = 0o644
 DIR_MODE = 0o755
 TEXT_ENCODING = "utf-8"
 
+# The card promises one pot and a bowl; the validator
+# below holds it to that promise so the rescue claim
+# in the title can never drift from the method.
+PROMISED_WASHING_UP = ("one pot", "bowl")
+
 OUTPUT_TEXT = (
     Path("/output/entry.txt")
     if Path("/output").is_dir()
@@ -194,6 +199,21 @@ def validate_card(text: str) -> None:
     assert "  " not in text, "card carries double spaces"
     assert "pasta water" in text and "glossy" in text, (
         "the emulsion technique must be stated"
+    )
+    lowered = text.lower()
+    for item in PROMISED_WASHING_UP:
+        assert item in lowered, f"card must promise {item!r} washing-up"
+    # The pasta water must be scooped before the noodles
+    # are drained; reversing those two verbs would make
+    # the rescue sauce impossible to finish.
+    assert lowered.index("scoop out") < lowered.index("drain"), (
+        "pasta water must be reserved before draining"
+    )
+    # One bowl does double duty as mixing bowl and
+    # serving bowl, so the method must whisk the sauce
+    # in the eating bowl rather than dirtying a second.
+    assert "eating bowl" in lowered, (
+        "sauce must be mixed in the eating bowl"
     )
 
     # Structure checks: presence of the right tokens is
