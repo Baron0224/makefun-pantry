@@ -150,28 +150,6 @@ def validate_card(text):
     for token in REQUIRED_TOKENS:
         assert token in text, f"missing required token: {token!r}"
 
-    steps = numbered_steps(text):
-    return [line for line in text.splitlines() if line[:2] in STEP_PREFIXES]
-
-
-def validate_card(text):
-    """Prove the card satisfies the gate and the task's shape.
-
-    Length alone does not make a recipe card: the ratios, the
-    timings and the four ordered steps are what let a tired
-    cook succeed without guessing, so each is required
-    verbatim. The whitespace checks guard against formatting
-    a sleepy reader could misread.
-    """
-    assert MIN_CARD_CHARS <= len(text) <= MAX_CARD_CHARS, (
-        f"card is {len(text)} chars, want {MIN_CARD_CHARS}-{MAX_CARD_CHARS}"
-    )
-    assert len(text) <= PLATFORM_MAX_CHARS, (
-        f"card is {len(text)} chars, over the {PLATFORM_MAX_CHARS} gate"
-    )
-    for token in REQUIRED_TOKENS:
-        assert token in text, f"missing required token: {token!r}"
-
     steps = numbered_steps(text)
     assert len(steps) == EXPECTED_STEP_COUNT, (
         f"found {len(steps)} numbered steps, want {EXPECTED_STEP_COUNT}"
