@@ -110,6 +110,7 @@ REQUIRED_TOKENS = (
     "1 tsp sugar",
     "2 tsp chilli",
     "60ml",
+    "1 tsp salt",
     "8 minutes",
     "30 seconds",
     "Pro tip:",
