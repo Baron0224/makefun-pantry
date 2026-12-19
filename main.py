@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Midnight Pantry Rescue Recipe Cards -- v3 revision.
+"""Midnight Pantry Rescue Recipe Cards -- v5 revision.
 
 Competition gate
 ----------------
@@ -13,101 +13,116 @@ list with exact ratios, a step-by-step method, and one
 pro tip. validate_card() checks the text before it is
 written and again after read-back.
 
-Why v3 abandons the v2 dish
----------------------------
-v2 (midnight peanut-chilli noodles, 868 chars) placed
-863 of 5695 in round 2, then fell to 1638 of 6117 in
-round 3 (score 512402). The round-3 board snapshot
-shows why: the entries ranked immediately around ours
-are a wall of peanut-chilli noodle variants --
-"Midnight Peanut-Chilli Noodles", "Chili-Crisp Peanut
-Noodles", "Midnight Peanut-Chilli Noodles + Crispy
-Chickpeas", "Midnight Peanut-Chili Noodles, Crispy
-Egg". In head-to-head judging, a card that differs
-from its neighbours only in garnish loses on judge
-criterion 4 (flavour and usefulness: the dish must
-sound genuinely good and solve a real problem) and
-criterion 5 (economy: nothing distinguishes one more
-noodle card). v3 therefore leaves the noodle cluster
-entirely: no noodles, no peanut, a different dish,
-and the hook in the first clause.
+Debrief: where this entry stands
+-------------------------------
+The stale-bread soup now ranked stands at 518 of
+6383 in round 4, score 581269. The earlier trajectory
+behind it ran 863 of 5695 and then 1638 of 6117 --
+the peanut-noodle line that sank into a crowded
+cluster of near-identical noodle cards. The soup
+escaped that cluster and scored, so v5 keeps its
+dish, its hook and its texture contrast, and spends
+the remaining rounds (round 5 cutoff 2026-12-19
+20:01 CST, final round 6 on Dec 20 08:01 CST) fixing
+what is actually wrong with the card rather than
+gambling on a new dish.
+
+Why v5 changes anything at all
+------------------------------
+v4 has a genuine technique flaw. It toasts the
+bread in all 2 tbsp of olive oil, which the bread
+soaks up, leaving the pot nearly dry when the
+garlic powder, smoked paprika and chilli flakes go
+in to bloom -- and dry spices over heat scorch,
+turning bitter instead of fragrant. v5 splits the
+oil: 1 tbsp to toast the bread, the remaining
+1 tbsp held back for the spice bloom, and makes
+that split the pro tip. That is a non-obvious,
+load-bearing help: it is the difference between
+fragrant and burnt (criteria 2 and 4). v5 also
+replaces v4's vague "mashing some beans" with
+"mashing a third of the beans", so a tired cook
+knows exactly how much to mash for a spoon-thick
+base (criteria 2 and 3). Dish, hook ("STALE
+BREAD'S SECOND LIFE") and the crisp-over-silk
+texture contrast stay, because they are the proven
+escape from the noodle cluster.
 
 Judge criteria written against (sealed RULES.txt)
 -------------------------------------------------
-1. A practical midnight pantry or kitchen rescue: a
-   real late-night dish from staples already on hand,
-   laid out across several lines.
-2. Ingredients, exact ratios and a step-by-step method
-   specific enough to cook from without guessing, and
-   a pro tip that is a real, non-obvious help.
-3. Clarity: a bleary-eyed cook can follow it on a
-   single pass -- plain wording, sensible sequence,
-   no ambiguity about quantities, heat or timing.
-4. Flavour and usefulness: genuinely good to eat at
-   midnight, and solves a real kitchen problem with
-   what a cook already has.
+1. A practical midnight rescue from staples: a real
+   late-night dish from what is already on hand.
+2. Exact ratios, a step method specific enough to
+   cook from without guessing, and a pro tip that
+   is a real, non-obvious help.
+3. Clarity for a bleary-eyed cook: plain wording,
+   sensible sequence, no ambiguity about
+   quantities, heat or timing on a single pass.
+4. Flavour and usefulness: genuinely good to eat
+   at midnight, and solves a real kitchen problem.
 5. Economy: every line earns its place; a card a
-   sleepy cook can scan in seconds reads better than
-   a long one.
+   sleepy cook can scan in seconds.
 
-Three v3 candidates were adjudicated
------------------------------------
-Candidate A -- midnight garlic-egg fried rice.
-Rejected. The board snapshot shows "Midnight
-Garlic-Egg Fried Rice" already ranked two places
-below us, so this swaps one crowded cluster for
-another (criterion 4: no differentiation). It also
-needs day-old cooked rice and a fresh egg on hand at
-midnight, which weakens the rescue claim
-(criterion 1), and its flavour ceiling -- garlic,
-egg, soy -- is the most familiar in the field.
+Candidates adjudicated for v5
+-----------------------------
+Candidate A -- switch the dish to a red-lentil
+dahl. Rejected. That dahl was built earlier but
+never judged, so swapping to it throws away a soup
+that has actually scored 581269 and replaces a
+known quantity with pure variance in the final two
+rounds. Lentils also need a longer simmer than a
+midnight rescue wants, which weakens criterion 1,
+and nothing about the dahl is proven to separate
+from the field the way the stale-bread hook has.
 
-Candidate B -- tinned tomato-egg skillet with garlic
-toast. Rejected. "Midnight Tomato-Egg Skillet +
-Garlic Toast" sits three places below us on the
-same board; tomato-and-egg is the other dish every
-entrant reaches for, so it loses the same
-head-to-heads v2 lost (criterion 4). It needs eggs
-and bread good enough to toast, so the "rescue" is
-only half real (criterion 1).
+Candidate B -- keep the soup, add a chilli-oil
+drizzle as a finishing step. Rejected. It adds an
+extra ingredient and an extra process at midnight
+for a garnish-level gain, which costs economy
+(criterion 5) and clarity (criterion 3). The oil
+split already carries the flavour work: the second
+spoonful blooms the paprika and chilli properly,
+so a drizzle would duplicate a job the card now
+does inside its existing four steps.
 
-Candidate C -- stale bread's second life: smoky
-tomato-bean soup (SHIPPED). The rescue is literal:
-80g of stale bread ends, a half tin of tomatoes
-(200g) and 150g of tinned white beans are exactly
-the sad leftovers a real kitchen holds at midnight,
-and
-nothing fresh is needed (criterion 1). Ratios are
-exact in grams, spoons and millilitres, every step
-carries a heat level or a timing (3 minutes, 30
-seconds, 6 minutes, 2 minutes), and the sequence
-never asks the cook to guess (criteria 2 and 3).
-Flavour is the point: smoked paprika and garlic
-bloomed in olive oil, a spoon-thick tomato base,
-and a texture contrast no noodle card offers --
-crisp-toasted bread edges that stay chewy while
-their centres melt into silky soup (criterion 4).
-The pro tip is the technique the dish stands on:
-toast the bread first so it keeps its chew, and
-finish with vinegar to wake up tinned tomatoes
-without extra salt (criterion 2). The hook leads
-the card -- "STALE BREAD'S SECOND LIFE" -- before
-any quantity is asked of the reader, and the card
-scans in one pass (criterion 5).
+Candidate C -- resubmit v4 verbatim. Rejected.
+That would carry two known defects into the final
+two rounds for no benefit: the all-oil toast that
+leaves the spice bloom to scorch, and the vague
+"some beans" where an exact fraction belongs.
+A card with a fixable flaw should be fixed, not
+re-entered as-is (criteria 2 and 4).
+
+Candidate D -- the split-oil soup (SHIPPED). Same
+rescue as before -- 80g of stale bread, 200g of
+tinned tomatoes (half a tin), 150g of tinned white
+beans, nothing fresh (criterion 1) -- with the oil
+split stated in the ingredient list ("2 tbsp olive
+oil, split") and executed in the steps: step 1
+toasts in 1 tbsp oil, step 2 blooms in the
+remaining 1 tbsp oil. Every ratio is exact, every
+step carries heat or timing, and "a third" removes
+the last guess (criteria 2 and 3). The pro tip
+names the reason the split matters -- bread drinks
+the first spoonful, so the spices need the second
+or they scorch -- and closes with the standing
+order of operations: toast first, vinegar last.
 
 What this program does
 ----------------------
 The card text is a constant below. The program
 validates it against the gate (length band, grams,
 minutes, servings, hook-first, required ratios and
-timings, exactly four steps in order, pro tip last,
-no stray whitespace a sleepy cook could misread),
-writes it atomically, then reads the file back and
-proves the landed bytes are exactly the validated
-text. The output directory is never chmodded: on the
-grader it is a mountpoint owned by another user, and
-chmodding it fails with EPERM; only the file's own
-mode is set, and even that is guarded.
+timings, the oil split in the ingredient block and
+in the steps, exactly four steps in order, cooking
+order locks, pro tip last, no stray whitespace a
+sleepy cook could misread), writes it atomically,
+then reads the file back and proves the landed
+bytes are exactly the validated text. The output
+directory is never chmodded: on the grader it is a
+mountpoint owned by another user, and chmodding it
+fails with EPERM; only the file's own mode is set,
+and even that is guarded.
 """
 
 import os
@@ -125,19 +140,21 @@ TEXT_ENCODING = "utf-8"
 FILE_MODE = 0o644
 
 # The hook must be the first clause of the card: the
-# judge compares two cards at a glance, and the v2
-# debrief showed a buried hook loses the first pass.
+# judge compares two cards at a glance, and the
+# earlier debrief showed a buried hook loses the
+# first pass.
 HOOK_FIRST_CLAUSE = "STALE BREAD'S SECOND LIFE"
 
 # Tokens the card must carry verbatim: the exact
-# ratios, the timings, the servings line, the rescue
-# ingredient, the texture contrast, and the pro tip.
+# ratios (including the v5 oil split), the timings,
+# the servings line, the rescue ingredient, the
+# texture contrast, and the pro tip.
 REQUIRED_TOKENS = (
     "Serves 1",
     "80g stale bread",
     "200g tinned tomatoes",
     "150g tinned white beans",
-    "2 tbsp olive oil",
+    "2 tbsp olive oil, split",
     "1 tsp garlic powder",
     "1 tsp smoked paprika",
     "1/2 tsp chilli flakes",
@@ -149,11 +166,13 @@ REQUIRED_TOKENS = (
     "30 seconds",
     "6 minutes",
     "2 minutes",
+    "mashing a third of the beans",
+    "remaining 1 tbsp oil",
     "Pro tip:",
 )
 
-# The v3 differentiation guard: the crowded cluster
-# v2 sat in must not reappear in any form.
+# The differentiation guard: the crowded cluster the
+# earlier noodle line sat in must not reappear.
 FORBIDDEN_CLUSTER_WORDS = ("peanut", "noodle", "spaghetti", "pasta")
 
 # Texture contrast is the flavour claim of this card;
@@ -185,7 +204,7 @@ You need:
 80g stale bread, torn thumb-size
 200g tinned tomatoes (half a tin)
 150g tinned white beans, drained
-2 tbsp olive oil
+2 tbsp olive oil, split
 1 tsp garlic powder
 1 tsp smoked paprika
 1/2 tsp chilli flakes
@@ -194,12 +213,12 @@ You need:
 1 tsp vinegar
 Salt, black pepper
 
-1. Medium-high heat: toast the bread in the oil 3 minutes till crisp and golden. Lift out.
-2. Medium heat, same pot: garlic, paprika, chilli 30 seconds till fragrant, not browned.
-3. Add tomatoes, beans, water, sugar, 1/2 tsp salt. Simmer 6 minutes, mashing some beans.
-4. Bread back in. Simmer 2 minutes till spoon-thick, crisp on top, melting below. Vinegar in, taste, salt. Eat from the pot.
+1. Medium-high heat: toast the bread in 1 tbsp oil 3 minutes till crisp and golden. Lift out.
+2. Medium heat, remaining 1 tbsp oil: garlic, paprika, chilli 30 seconds till fragrant, not browned.
+3. Add tomatoes, beans, water, sugar, 1/2 tsp salt. Simmer 6 minutes, mashing a third of the beans.
+4. Bread back in. Simmer 2 minutes till spoon-thick, crisp on top, silk below. Vinegar in, taste, salt. Eat from the pot.
 
-Pro tip: toast the bread first, never last - edges stay crisp while centres melt into silk. Vinegar last wakes tinned tomatoes without extra salt."""
+Pro tip: split the oil - bread drinks the first spoonful, so bloom the spices in the second or they scorch. Toast first, vinegar last."""
 
 
 # --- Validation -----------------------------------------------------------
@@ -219,9 +238,11 @@ def validate_card(text: str) -> None:
 
     Length alone does not make a recipe card: grams,
     minutes and servings are what let a tired cook
-    succeed without guessing, the hook must lead, and
-    the whitespace checks guard against a card whose
-    formatting a sleepy reader could misread.
+    succeed without guessing, the hook must lead, the
+    v5 oil split must be stated and then actually
+    executed in order, and the whitespace checks
+    guard against a card whose formatting a sleepy
+    reader could misread.
     """
     # Gate length, with the task's narrower band inside it.
     assert MIN_CARD_CHARS <= len(text) <= MAX_CARD_CHARS, (
@@ -248,7 +269,7 @@ def validate_card(text: str) -> None:
     for token in REQUIRED_TOKENS:
         assert token in text, f"missing required token: {token!r}"
 
-    # Differentiation: none of the v2 cluster's words.
+    # Differentiation: none of the old cluster's words.
     lowered = text.lower()
     for word in FORBIDDEN_CLUSTER_WORDS:
         assert word not in lowered, (
@@ -262,6 +283,16 @@ def validate_card(text: str) -> None:
     for pole in TEXTURE_CONTRAST:
         assert pole in lowered, f"texture contrast pole missing: {pole!r}"
 
+    # v5 precision locks: the vague mashing wording
+    # this revision exists to remove must not creep
+    # back, and the pro tip must carry the split-oil
+    # reasoning, not just the instruction.
+    assert "mashing some" not in lowered, (
+        "vague mashing wording must stay replaced by 'a third'"
+    )
+    assert "split the oil" in lowered, "pro tip must name the oil split"
+    assert "scorch" in lowered, "pro tip must name the scorch it prevents"
+
     steps = _numbered_steps(text)
     assert len(steps) == EXPECTED_STEP_COUNT, (
         f"found {len(steps)} numbered steps, want {EXPECTED_STEP_COUNT}"
@@ -272,26 +303,47 @@ def validate_card(text: str) -> None:
 
     # Locality: presence is not enough if a ratio sits
     # in the wrong place. Every gram/millilitre/spoon
-    # quantity must be readable in the ingredient block
-    # before cooking starts, and every step must carry
-    # a heat level or a timing so no step asks the
-    # cook to guess (judge criteria 2 and 3).
+    # quantity -- and the word "split" that v5 hangs
+    # the technique on -- must be readable in the
+    # ingredient block before cooking starts; the
+    # steps must then spend the oil as 1 tbsp at a
+    # time; and every step must carry a heat level or
+    # a timing so no step asks the cook to guess
+    # (judge criteria 2 and 3).
     ingredient_block = text.split("\n1. ", 1)[0]
     for ratio in ("80g", "200g", "150g", "250ml", "2 tbsp", "1 tsp", "1/2 tsp"):
         assert ratio in ingredient_block, (
             f"ratio {ratio!r} missing from the ingredient block"
         )
+    assert "split" in ingredient_block, (
+        "the oil split must be declared in the ingredient block"
+    )
+    steps_text = "\n".join(steps)
+    assert "1 tbsp" in steps_text, (
+        "steps must spend the split oil a tablespoon at a time"
+    )
     heat_or_time = ("heat", "simmer", "minutes", "seconds")
     for step in steps:
         assert any(cue in step.lower() for cue in heat_or_time), (
             f"step carries neither heat nor timing: {step!r}"
         )
 
-    # Cooking order is the recipe: the bread must be
-    # toasted before the soup simmers (that is what
-    # keeps its chew), and the vinegar must go in
-    # after the bread returns, at the end, where the
-    # pro tip says it wakes the tomatoes up.
+    # Cooking order is the recipe. The oil split is
+    # executed in order -- step 1 toasts in the first
+    # 1 tbsp oil, step 2 blooms in the remaining
+    # 1 tbsp oil -- the bread is toasted before the
+    # soup simmers (that is what keeps its chew), and
+    # the vinegar goes in after the bread returns, at
+    # the end, where the pro tip says it belongs.
+    assert "1 tbsp oil" in steps[0], (
+        f"step 1 must toast in 1 tbsp oil: {steps[0]!r}"
+    )
+    assert "remaining 1 tbsp oil" in steps[1], (
+        f"step 2 must bloom in the remaining oil: {steps[1]!r}"
+    )
+    assert lowered.index("1 tbsp oil") < lowered.index("remaining 1 tbsp oil"), (
+        "the toast's tablespoon must come before the remaining tablespoon"
+    )
     assert lowered.index("toast the bread") < lowered.index("simmer 6"), (
         "bread must be toasted before the soup simmers"
     )
@@ -352,6 +404,28 @@ def validate_card(text: str) -> None:
     )
     assert step_minutes <= 15, (
         f"timed steps total {step_minutes} minutes, over the stated 15"
+    )
+
+    # Second-pass hardening (added after a full local
+    # run): the split-oil repair is the v5 change, so
+    # lock its arithmetic - the two 1-tbsp halves must
+    # add back to the 2 tbsp the ingredient line
+    # promises, and neither half may be spent twice.
+    # The thickener also stays singular: mashing a
+    # third of the beans is the card's one texture
+    # move, named once so a cook does not mash again
+    # at the bread step and lose the contrast.
+    assert ingredient_block.count("2 tbsp olive oil") == 1, (
+        "ingredient line must promise exactly 2 tbsp olive oil"
+    )
+    assert steps_text.count("1 tbsp oil") == 2, (
+        "the split oil must be spent in exactly two steps"
+    )
+    assert lowered.count("a third of the beans") == 1, (
+        "the mash-a-third thickener must be named once"
+    )
+    assert lowered.count("crisp on top, silk below") == 1, (
+        "the texture landing must appear once, at the end"
     )
 
 
