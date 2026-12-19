@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Baron0224/makefun-pantry/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leaderboard)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Baron0224/makefun-pantry/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 
-Midnight Pantry Rescue Recipe Cards: stale bread's second life — a smoky tomato-bean soup built from 80g of stale bread and two half tins, the bread toasted crisp in half the oil then simmered spoon-thick so every spoonful crunches and soothes, in four timed steps with one pro tip (split the oil, or the spices scorch). The program writes the recipe card to /output/entry.txt.
+Midnight Pantry Rescue Recipe Cards: "Crisp top, silk below" — a 12-minute stale-bread tomato-bean soup for one, all cupboard, no chopping. Eighty grams of stale bread are toasted crisp in half the oil, tinned tomatoes and white beans simmer spoon-thick with bloomed smoked paprika, then the bread floats on top in one layer, never stirred, so its bases silk into the soup while the tops stay crisp. The 933-character card carries exact ratios (oil and salt both split and spent step by step), four timed steps whose minutes and seconds sum inside the stated total, and one pro tip: float, do not stir — sunk bread is porridge in a minute. `main.py` validates the card against the gate and writes it to `output/entry.txt`.
 
 ## Run it
 
